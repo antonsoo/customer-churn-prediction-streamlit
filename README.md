@@ -157,7 +157,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Contact
 
-Anton Soloviev - https://www.upwork.com/freelancers/~01b9d171164a005062
+Anthony Mercer - https://www.upwork.com/freelancers/~01b9d171164a005062
 
 ## Acknowledgements
 
